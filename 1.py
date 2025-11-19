@@ -1,9 +1,6 @@
 # Basic If-Else Problems:
 
-#Name->Anubhav Dubey
-#Enrollment No->0157AL231038
-#Batch->5
-#Batch Time->10:30-12:10
+
 # 1. Check whether a number is positive, negative or zero.
 num = int(input("Enter the number you want to check : "))
 if num < 0:
